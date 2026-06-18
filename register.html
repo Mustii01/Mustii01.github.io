@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GameLounge — Create Account</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="register">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="auth">
+      <div class="card auth__card">
+        <div class="card__pad-lg">
+          <div class="auth__header">
+            <div class="brand">
+              <div class="brand__mark" aria-hidden="true"></div>
+              <div>
+                <div class="brand__name">GameLounge</div>
+                <span class="brand__tag">Premium indie showcase • Local-only</span>
+              </div>
+            </div>
+            <h1 class="title" style="font-size: 22px; margin-top: 8px">Create Account</h1>
+            <p class="subtitle">Register once, then your likes and reviews persist locally.</p>
+          </div>
+
+          <main id="main">
+            <div class="alert alert--error" data-alert hidden></div>
+
+            <form class="form" data-register-form>
+              <div class="field">
+                <div class="label">Username</div>
+                <input class="input" type="text" autocomplete="username" placeholder="Mustafa_Sohail" data-username />
+                <div class="help">3–16 characters, start with a letter. Letters, numbers, and _ only.</div>
+              </div>
+
+              <div class="field">
+                <div class="label">Email</div>
+                <input class="input" type="email" autocomplete="email" placeholder="you@example.com" data-email />
+              </div>
+
+              <div class="field">
+                <div class="label">Password</div>
+                <input class="input" type="password" autocomplete="new-password" placeholder="At least 6 characters" data-password />
+              </div>
+
+              <div class="btn-row">
+                <button class="btn btn--primary" type="submit">Create account</button>
+                <a class="btn btn--ghost" href="index.html">Back to login</a>
+              </div>
+            </form>
+
+            <div class="auth__footer">Already have an account? <a href="index.html">Login</a></div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
